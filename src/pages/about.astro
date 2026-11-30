@@ -4,6 +4,7 @@ import '../styles/pages.css';
 import { Image } from 'astro:assets';
 import { fetchGraphQL } from '../lib/api';
 import GET_SINGLE_PAGE from '../lib/queries/getSinglePage';
+import { sanitizePostContent } from '../lib/sanitize';
 import type { Post } from '../types';
 
 const variables = { id: '2' };
@@ -11,7 +12,7 @@ const variables = { id: '2' };
 let singlePost: Post = null;
 
 try {
-  const { page } = await fetchGraphQL(GET_SINGLE_PAGE, variables);
+  const { page } = await fetchGraphQL<{ page: Post }>(GET_SINGLE_PAGE, variables);
   singlePost = page;
 } catch (error) {
   console.error('Error fetching GraphQL data:', error);
@@ -33,6 +34,6 @@ try {
   }
   <div class="container">
     <h1>{singlePost?.title}</h1>
-    <div set:html={singlePost?.content} />
+    <div set:html={singlePost?.content && sanitizePostContent(singlePost.content)} />
   </div>
 </BaseLayout>

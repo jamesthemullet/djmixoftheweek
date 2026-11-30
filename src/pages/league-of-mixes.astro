@@ -4,15 +4,17 @@ import "../styles/pages.css";
 import { Image } from "astro:assets";
 import { FALLBACK_IMAGE as fallbackImage } from "../consts";
 import { fetchGraphQL } from "../lib/api";
+import { DEFAULT_PAGE_SIZE } from "../lib/constants";
 import ALL_POSTS_QUERY from "../lib/queries/allPosts";
 import GET_SINGLE_PAGE from "../lib/queries/getSinglePage";
+import { sanitizePostContent } from "../lib/sanitize";
 import type { Post } from "../types";
 
 const variables = { id: "407" };
 let singlePost: Post = null;
 
 try {
-	const { page } = await fetchGraphQL(GET_SINGLE_PAGE, variables);
+	const { page } = await fetchGraphQL<{ page: Post }>(GET_SINGLE_PAGE, variables);
 	singlePost = page;
 } catch (error) {
 	console.error("Error fetching GraphQL data:", error);
@@ -25,8 +27,8 @@ let endCursor = null;
 
 try {
 	while (hasNextPage) {
-		const { posts } = await fetchGraphQL(ALL_POSTS_QUERY, {
-			first: 100,
+		const { posts }: { posts: any } = await fetchGraphQL(ALL_POSTS_QUERY, {
+			first: DEFAULT_PAGE_SIZE,
 			after: endCursor,
 		});
 
@@ -82,7 +84,7 @@ const genresJson = JSON.stringify(allGenres);
   }
   <div class="container">
     <h1>{singlePost?.title}</h1>
-    <div set:html={singlePost?.content} />
+    <div set:html={singlePost?.content && sanitizePostContent(singlePost.content)} />
 
     <div
       x-data={`{
