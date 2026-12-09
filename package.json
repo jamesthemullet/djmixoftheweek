@@ -20,7 +20,7 @@
   "dependencies": {
     "@astrojs/alpinejs": "^1.0.0",
     "@astrojs/partytown": "2.1.9",
-    "@astrojs/rss": "4.0.19",
+    "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vercel": "11.0.22",
     "@types/alpinejs": "^3.13.11",
@@ -35,7 +35,7 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/ts-plugin": "1.11.0",
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@emnapi/core": "^1.11.3",
     "@emnapi/runtime": "^1.11.3",
     "@playwright/test": "^1.59.1",
