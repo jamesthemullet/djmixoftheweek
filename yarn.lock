@@ -7,22 +7,14 @@
   resolved "https://registry.yarnpkg.com/@astrojs/alpinejs/-/alpinejs-1.0.0.tgz#4344fc6e140d1a35e4d37337d1964d7b0a89d33f"
   integrity sha512-xmLFD8MBunXCG39nS3dmINQfdhqlDNbHAYyw8n6jfLGL/AFeyYOtz6p1EtXX8NEbGLHk7mUOHoaC3j1WudUYoQ==
 
-"@astrojs/astro2tsx@^0.1.2":
-  version "0.1.3"
-  resolved "https://registry.yarnpkg.com/@astrojs/astro2tsx/-/astro2tsx-0.1.3.tgz#b288efe81d703937b0a67440bd7edae52b1d210d"
-  integrity sha512-GMDC7Eo0myBUA/QLBl0u+OcegJ8LiBhccmNZR34KmprQNP8gQUJlWlOOZWUsxNA2rNS6GuPYcGDyLoPnjmn4/Q==
+"@astrojs/astro2tsx@^0.1.2", "@astrojs/astro2tsx@^0.1.6":
+  version "0.1.6"
+  resolved "https://registry.yarnpkg.com/@astrojs/astro2tsx/-/astro2tsx-0.1.6.tgz#6123f1688345300e59f0ce028665b55bb4ce4263"
+  integrity sha512-dbGUIf6YyX7Rba7pdspLMfixXGz0+0jlcs490FJjeupJHKjACC4kFBpPPSBAUbpCNVuZomr9u1/4F0vNCrHmZQ==
   dependencies:
-    "@emnapi/core" "1.11.3"
-    "@napi-rs/wasm-runtime" "1.2.4"
-
-"@astrojs/astro2tsx@^0.1.3":
-  version "0.1.4"
-  resolved "https://registry.yarnpkg.com/@astrojs/astro2tsx/-/astro2tsx-0.1.4.tgz#a810b90d4fa6523af65b92904e8baa91ee136e24"
-  integrity sha512-5dJqY4i1AlXxcsSFHkaegnrgdVs9J4U93y/YF0xmvmSOcNYVQnf4db3IhvqHZ5v8biLPlPlFmlYsqHj0c4/ZSA==
-  dependencies:
-    "@emnapi/core" "1.11.3"
-    "@emnapi/runtime" "1.11.3"
-    "@napi-rs/wasm-runtime" "1.2.4"
+    "@emnapi/core" "2.0.0-beta.3"
+    "@emnapi/runtime" "2.0.0-beta.3"
+    "@napi-rs/wasm-runtime" "1.2.7"
 
 "@astrojs/check@0.9.12":
   version "0.9.12"
@@ -208,15 +200,15 @@
     is-docker "^4.0.0"
     package-manager-detector "^1.9.0"
 
-"@astrojs/ts-plugin@1.11.0":
-  version "1.11.0"
-  resolved "https://registry.yarnpkg.com/@astrojs/ts-plugin/-/ts-plugin-1.11.0.tgz#e71126408954aa1408029c2030634e48f5f48bbc"
-  integrity sha512-kENCuzudIiI8RWjzd68okOS7N1VJ/HZ7wiwpreztdIE5vl4q8HkNP9fxYArrbNfTlEWDihHfoM78h4XgbMt92A==
+"@astrojs/ts-plugin@1.11.1":
+  version "1.11.1"
+  resolved "https://registry.yarnpkg.com/@astrojs/ts-plugin/-/ts-plugin-1.11.1.tgz#124f91f2d6fdf302e37020e956c2d082c573ac18"
+  integrity sha512-WO+2eiVhSVD1h4wL+RiIYjoCPx8xPfG/PNUvLRVSymKLP0qYTvuYjXnIb3c9uY3X1rk6OFUOX2M6GYDV7tY6dw==
   dependencies:
-    "@astrojs/astro2tsx" "^0.1.3"
+    "@astrojs/astro2tsx" "^0.1.6"
     "@astrojs/yaml2ts" "^0.2.4"
-    "@volar/language-core" "~2.4.30"
-    "@volar/typescript" "~2.4.30"
+    "@volar/language-core" "~2.4.31"
+    "@volar/typescript" "~2.4.31"
 
 "@astrojs/vercel@12.0.0":
   version "12.0.0"
@@ -746,14 +738,7 @@
     semver "^7.5.3"
     tar "^7.4.0"
 
-"@napi-rs/wasm-runtime@1.2.4":
-  version "1.2.4"
-  resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.4.tgz#ae38d9ea8483942054c5d82f00c0163374cd1e5f"
-  integrity sha512-AJxoUD2/15ESHbvpcyjU274nsAPLuOtPHCk0vKJM5pj//Fg/B1FXNWjPnXTT9PymCYYiHo4zPj0ZomXBKhoy7g==
-  dependencies:
-    "@tybys/wasm-util" "^0.10.3"
-
-"@napi-rs/wasm-runtime@^1.2.7", "@napi-rs/wasm-runtime@~1.2.7":
+"@napi-rs/wasm-runtime@1.2.7", "@napi-rs/wasm-runtime@^1.2.7", "@napi-rs/wasm-runtime@~1.2.7":
   version "1.2.7"
   resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.7.tgz#8af2f08d9c9ef4fbbee90060dc6b5c1ca19e4739"
   integrity sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==
@@ -1474,19 +1459,19 @@
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-"@volar/language-core@2.4.28", "@volar/language-core@~2.4.28":
+"@volar/language-core@2.4.28":
   version "2.4.28"
   resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.28.tgz#c21f365a91c1dffe8bd7264fd491770c8d74fef3"
   integrity sha512-w4qhIJ8ZSitgLAkVay6AbcnC7gP3glYM3fYwKV3srj8m494E3xtrCv6E+bWviiK/8hs6e6t1ij1s2Endql7vzQ==
   dependencies:
     "@volar/source-map" "2.4.28"
 
-"@volar/language-core@2.4.31", "@volar/language-core@~2.4.30":
-  version "2.4.31"
-  resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.31.tgz#eef387ba605bf98cef16cef973db57ca9daeeb70"
-  integrity sha512-OM+OZfynHa1/4WlC8klqvwTQVmhYUZuwpAKdfl/rlvK8jaIozMD5qwXsOkxcRJA2tC+TEFsG1K81lNP4s/IAzQ==
+"@volar/language-core@2.4.33", "@volar/language-core@~2.4.28", "@volar/language-core@~2.4.31":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.33.tgz#cea7e35d5892afe6da34711d31102e1bc1099115"
+  integrity sha512-L9ca3VBXO/2kmch+W9DZScEPbtRgHMG1bI+ok9an6bRrV3faaLZMO6pv+H65VHkO2DGWXeRMu+06kl6TYrm7DA==
   dependencies:
-    "@volar/source-map" "2.4.31"
+    "@volar/source-map" "2.4.33"
 
 "@volar/language-server@~2.4.28":
   version "2.4.28"
@@ -1513,12 +1498,12 @@
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-"@volar/language-service@2.4.31":
-  version "2.4.31"
-  resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.31.tgz#d3a725244a8a554765afe7d1e82d7e51150a28d1"
-  integrity sha512-LM9HFsBVhHZ7RbFUZK9P23FvamK8XCDcN0kNgOTts02wVgnygo3ReLbmBmUZ3GuYnrYn6HHoQvqk/eHIzzTnrg==
+"@volar/language-service@2.4.33":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.33.tgz#7a00c0f365c81834559ebb8a3c2728c96d99babc"
+  integrity sha512-efPlcF4VtcrPtj7XhhnNSF0eXfdowo2Kw/vLMD9Hn71dQzaWi/hNsLQ9vChZyMV7dK74jnL2jU9vtD/vkDslBw==
   dependencies:
-    "@volar/language-core" "2.4.31"
+    "@volar/language-core" "2.4.33"
     vscode-languageserver-protocol "^3.17.5"
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
@@ -1528,10 +1513,10 @@
   resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.28.tgz#b40254e8c96199e5f1e0796777c593c617ad270e"
   integrity sha512-yX2BDBqJkRXfKw8my8VarTyjv48QwxdJtvRgUpNE5erCsgEUdI2DsLbpa+rOQVAJYshY99szEcRDmyHbF10ggQ==
 
-"@volar/source-map@2.4.31":
-  version "2.4.31"
-  resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.31.tgz#0b9020e8c727b7b596f799fe85bc0368a905031a"
-  integrity sha512-odi31S3mKm57aO7Pd5P624FmGIB49U4lUPnYRUKvCDa8WZy5N5Yb+GMp2WJNaeIr4+q0ijNpuHsJLrfEiWvHtA==
+"@volar/source-map@2.4.33":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.33.tgz#0931197a1ee7db7d7966a92f83d6add326a4bbdf"
+  integrity sha512-wyixlrG2LrwZ3SdQSMn5MZV4++j5BjD7Q0gxaHW1I3XBjXfMN5Dvs7vQvaJJu5n6+xFi0ruGyZK5sprlcYzCsw==
 
 "@volar/typescript@2.4.28":
   version "2.4.28"
@@ -1542,13 +1527,13 @@
     path-browserify "^1.0.1"
     vscode-uri "^3.0.8"
 
-"@volar/typescript@~2.4.30":
-  version "2.4.31"
-  resolved "https://registry.yarnpkg.com/@volar/typescript/-/typescript-2.4.31.tgz#8c0b544de34d06cc918eac200ebf8381e18a98e5"
-  integrity sha512-OBHLLAi03AmaRWqzytdFhgtW2B3HM+2/vXFkvnZAlEKltalUTyu+No7g9aZx7e9efrDLOtHsd/3PgCHSfgVJ/Q==
+"@volar/typescript@~2.4.31":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/typescript/-/typescript-2.4.33.tgz#65955c8957d2e88d9cf3a5e0c8243859cc447d14"
+  integrity sha512-SIcmP2yg3JHT5E+D1CfXVbC1yZM0l+Hg+KJKPg11Otlh8rjVwZbB3jqCY38l9hA/HacFkdt/6txLGfnewC+dNw==
   dependencies:
-    "@volar/language-core" "2.4.31"
-    "@volar/language-service" "2.4.31"
+    "@volar/language-core" "2.4.33"
+    "@volar/language-service" "2.4.33"
     path-browserify "^1.0.1"
     vscode-uri "^3.0.8"
 
