@@ -30,7 +30,7 @@
     "alpinejs": "^3.14.9",
     "astro": "7.5.2",
     "astro-seo": "^1.0.0",
-    "sanitize-html": "2.18.2"
+    "sanitize-html": "2.19.0"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
